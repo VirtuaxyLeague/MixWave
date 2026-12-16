@@ -116,12 +116,6 @@ MixWave 本身不需要系統管理員權限。如果你的電腦缺少 Microsof
 </details>
 
 <details>
-<summary><b>要付費嗎？</b></summary>
-
-不用，可以免費下載使用。
-</details>
-
-<details>
 <summary><b>可以直接用 OBS 的場景設定嗎？</b></summary>
 
 MixWave 的操作方式和 OBS 一樣，但場景要在 MixWave 裡重新建立，存成 `.mwx` 節目檔。
