@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MiJiou/MixWave/releases/latest"><img src="https://img.shields.io/github/v/release/MiJiou/MixWave?label=%E4%B8%8B%E8%BC%89%E6%9C%80%E6%96%B0%E7%89%88&style=for-the-badge&color=2bb9a0" alt="下載最新版"></a>
+  <a href="https://github.com/VirtuaxyLeague/MixWave/releases/latest"><img src="https://img.shields.io/github/v/release/VirtuaxyLeague/MixWave?label=%E4%B8%8B%E8%BC%89%E6%9C%80%E6%96%B0%E7%89%88&style=for-the-badge&color=2bb9a0" alt="下載最新版"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge&logo=windows" alt="Windows 10 / 11 x64">
   <img src="https://img.shields.io/badge/OBS%20%E5%BC%95%E6%93%8E-33.0.3-302E31?style=for-the-badge&logo=obsstudio" alt="OBS 引擎 33.0.3">
 </p>
@@ -83,7 +83,7 @@ MixWave 把兩邊的長處放進同一套軟體：
 
 ## 下載與安裝
 
-1. 到 **[Releases](https://github.com/MiJiou/MixWave/releases/latest)** 下載 `MixWave-Setup-<版本>-x64.exe`。
+1. 到 **[Releases](https://github.com/VirtuaxyLeague/MixWave/releases/latest)** 下載 `MixWave-Setup-<版本>-x64.exe`。
 2. 直接執行安裝檔，會裝在目前使用者的資料夾，不需要系統管理員權限。
 3. 安裝檔目前沒有數位簽章，Windows SmartScreen 可能會顯示「Windows 已保護您的電腦」。請按 **「其他資訊」→「仍要執行」**。
 
@@ -130,7 +130,7 @@ MixWave 的操作方式和 OBS 一樣，但場景要在 MixWave 裡重新建立�
 <details>
 <summary><b>遇到問題或想提建議？</b></summary>
 
-歡迎到 [Issues](https://github.com/MiJiou/MixWave/issues) 回報，或來信 virtuaxyleague@gmail.com。
+歡迎到 [Issues](https://github.com/VirtuaxyLeague/MixWave/issues) 回報，或來信 virtuaxyleague@gmail.com。
 </details>
 
 ## 授權與聯絡
@@ -164,7 +164,7 @@ MixWave 的操作方式和 OBS 一樣，但場景要在 MixWave 裡重新建立�
 
 ### Install
 
-Download the latest installer from [Releases](https://github.com/MiJiou/MixWave/releases/latest) and run it. No admin rights are needed. The installer is not signed yet, so SmartScreen may warn you: choose **More info → Run anyway**.
+Download the latest installer from [Releases](https://github.com/VirtuaxyLeague/MixWave/releases/latest) and run it. No admin rights are needed. The installer is not signed yet, so SmartScreen may warn you: choose **More info → Run anyway**.
 
 Requires Windows 10 or 11 (64-bit). The interface is in Traditional Chinese.
 
