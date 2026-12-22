@@ -83,7 +83,7 @@ MixWave 把兩邊的長處放進同一套軟體：
 
 ## 下載與安裝
 
-1. 到 **[Releases](https://github.com/VirtuaxyLeague/MixWave/releases/latest)** 下載 `MixWave-Setup-<版本>-x64.exe`。
+1. 到 **[Releases](https://github.com/VirtuaxyLeague/MixWave/releases/latest)** 下載 `MixWave-Setup-<版本>-stable-x64.exe`。
 2. 直接執行安裝檔，會裝在目前使用者的資料夾，不需要系統管理員權限。
 3. 安裝檔目前沒有數位簽章，Windows SmartScreen 可能會顯示「Windows 已保護您的電腦」。請按 **「其他資訊」→「仍要執行」**。
 
